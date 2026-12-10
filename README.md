@@ -1,48 +1,53 @@
-# Hi, I'm Md Ashraful Islam Sami 👋
+<div align="center">
 
-**Computer Science Undergraduate @ BRAC University** · Dhaka, Bangladesh  
-Building full-stack web applications, AI/ML experiments, and Kotlin Multiplatform mobile apps.
+<img src="https://avatars.githubusercontent.com/u/240030138?v=4" width="150" height="150" alt="Md Ashraful Islam Sami" />
 
----
+## Md Ashraful Islam Sami
 
-### 🚀 About Me
-- 🎓 Pursuing B.Sc. in Computer Science & Engineering at **BRAC University**
-- 💻 Focused on **Full-Stack Web Development**, **Machine Learning / Deep Learning**, and **Kotlin Multiplatform (KMP)**
-- 🌱 Always exploring clean developer tooling, open-source web templates, and applied AI in education
-- 📫 Reach me at **[ashraful.islam.sami@g.bracu.ac.bd](mailto:ashraful.islam.sami@g.bracu.ac.bd)**
+**CS Graduate @ BRAC University · IT Officer @ BRAC University FabLab: Innovation Support Facilities**
 
----
+*Full-Stack · AI/ML · Kotlin Multiplatform Developer*
 
-### 🛠️ Tech Stack
+<br/>
 
-**Languages & Mobile**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<a href="mailto:ashraful.islam.sami@g.bracu.ac.bd">
+  <img src="https://img.shields.io/badge/Email-ashraful.islam.sami%40g.bracu.ac.bd-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/ashrafulislamsami-design?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-Repositories-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+</a>
+<a href="https://github.com/ashrafulislamsami-design">
+  <img src="https://img.shields.io/badge/BRACU_FabLab-IT_Officer-0A66C2?style=for-the-badge&logo=probot&logoColor=white" alt="BRAC University FabLab" />
+</a>
 
-**Web, AI/ML & Tooling**  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br/><br/>
 
----
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashrafulislamsami-design&theme=github_dark" width="400" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ashrafulislamsami-design&theme=github_dark" width="400" alt="Top Languages by Repo" />
 
-### 📌 Featured Projects
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ashrafulislamsami-design&theme=github_dark" width="400" alt="Top Languages by Commit" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ashrafulislamsami-design&theme=github_dark&utcOffset=6" width="400" alt="Productive Time" />
 
-| Project | Description | Stack |
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ashrafulislamsami-design&theme=github-dark-blue&hide_border=true&background=0d1117" width="420" alt="Contribution Streak" />
+
+<br/><br/>
+
+### Tech Stack
+
+<img src="https://skillicons.dev/icons?i=ts,js,kotlin,py,react,nextjs,nodejs,tailwind,git,github,vscode&theme=dark" alt="Tech Stack" />
+
+<br/><br/>
+
+### Featured Projects
+
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**Shikkhoksathi**](https://github.com/ashrafulislamsami-design/Shikkhoksathi) | AI-powered tutoring and educational platform with personalized student pathways, gamification, and interactive lesson & IEP generation tools for teachers. | JavaScript |
-| [**academic-fablab-web-template**](https://github.com/ashrafulislamsami-design/academic-fablab-web-template) | Modern, open-source Next.js 15 template for university fabrication labs, maker spaces, and prototyping facilities (zero-DB, Vercel-ready). | TypeScript · Next.js 15 |
-| [**Expense_App_KMP_iOS**](https://github.com/ashrafulislamsami-design/Expense_App_KMP_iOS) | Cross-platform expense tracking application built with Kotlin Multiplatform targeting iOS. | Kotlin · KMP |
-| [**CSE-425-Project-Fall-25**](https://github.com/ashrafulislamsami-design/CSE-425-Project-Fall-25) | Unsupervised learning research project exploring Variational Autoencoders (VAE) for single-language music clustering. | Jupyter Notebook · AI/ML |
-| **CampusLaunch** ([Frontend](https://github.com/ashrafulislamsami-design/CampusLaunch_Frontend) · [Backend](https://github.com/ashrafulislamsami-design/CampusLaunch_Backend)) | Full-stack university startup & innovation platform built for CSE471. | JavaScript · Full-Stack |
+| [**Shikkhoksathi**](https://github.com/ashrafulislamsami-design/Shikkhoksathi) | AI-assisted educator companion & learning platform | JavaScript |
+| [**academic-fablab-web-template**](https://github.com/ashrafulislamsami-design/academic-fablab-web-template) | Modern web template for academic FabLabs & innovation spaces | TypeScript |
+| [**Expense_App_KMP_iOS**](https://github.com/ashrafulislamsami-design/Expense_App_KMP_iOS) | Cross-platform expense tracker targeting Android & iOS | Kotlin (KMP) |
+| [**CSE-425-Project-Fall-25**](https://github.com/ashrafulislamsami-design/CSE-425-Project-Fall-25) | Neural networks & deep learning research project (BRACU) | Jupyter / Python |
+| [**CampusLaunch**](https://github.com/ashrafulislamsami-design/CampusLaunch_Frontend) ([Backend](https://github.com/ashrafulislamsami-design/CampusLaunch_Backend)) | Full-stack student startup & campus launchpad platform | JavaScript / Node.js |
 
----
-
-### 📬 Connect
-
-[![Email](https://img.shields.io/badge/Email-ashraful.islam.sami%40g.bracu.ac.bd-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashraful.islam.sami@g.bracu.ac.bd)
-[![GitHub](https://img.shields.io/badge/GitHub-ashrafulislamsami--design-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashrafulislamsami-design)
+</div>
